@@ -242,3 +242,7 @@ Provide examples to demonstrate
 
 > This folder contains all the above: [https://github.com/MalteMagnussen/Fullstack-JavaScript/tree/master/week3](https://github.com/MalteMagnussen/Fullstack-JavaScript/tree/master/week3)
 > Can't be bothered to sit and filter it all down into github links here. I got it all named so I can find it easily in VS Code. 
+
+
+
+> Written with [StackEdit](https://stackedit.io/).
